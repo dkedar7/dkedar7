@@ -18,7 +18,7 @@ I studied chemical engineering at the Institute of Chemical Technology in Mumbai
 ### Applied work
 
 - **[Lighthouse](https://swan-forum.com/publications/swan-launches-lighthouse/)** is an AI assistant I built with SWAN, the Smart Water Networks Forum. It answers questions from SWAN's library of case studies, reports and interviews.
-- **[Materials Agent](https://github.com/dkedar7/materials-agent)** draws, describes and compares molecules when you ask in plain words. A joint project.
+- **[Materials Agent](https://github.com/dkedar7/materials-agent)** draws, describes and compares molecules when you ask in plain words. Built with Archit Datar.
 - **[Production scheduling](https://github.com/dkedar7/ProductionScheduling)** finds the lowest-cost production plan for a manufacturing facility with several sites. A team project, written up step by step.
 - **[Eyes in the Sky](https://proceedings.scipy.org/articles/jcuj3732)** estimates a sign of algal blooms in New York State lakes from satellite images. Published in the SciPy 2025 proceedings.
 
