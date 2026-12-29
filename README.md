@@ -9,11 +9,13 @@ I studied chemical engineering at the Institute of Chemical Technology in Mumbai
 - **[Fast Dash](https://github.com/dkedar7/fast_dash)** turns a Python function into a web app with one decorator.
 - **[dstory](https://github.com/dkedar7/dstory)** turns a pandas DataFrame into a scrolling data story or slides, in one HTML file. [See one](https://dkedar7.github.io/dstory/demo/).
 - **[PyShala](https://github.com/dkedar7/pyshala)** runs your own interactive Python course in the browser, from lessons written in YAML.
+- **[Everytap](https://everytap.web.app)** shows what public records say about the drinking water at a US address, with the source and date beside every number. It's a first version, not yet reviewed by a drinking water professional.
 
 ### AI agents
 
 - **[LangStage](https://github.com/dkedar7/langstage)** gives the LangGraph agent you already wrote a place to work: [web](https://github.com/dkedar7/langstage), [terminal](https://github.com/dkedar7/langstage-cli), [JupyterLab](https://github.com/dkedar7/langstage-jupyter), [VS Code](https://github.com/dkedar7/langstage-vscode) and [documents](https://github.com/dkedar7/langstage-codraft).
 - **[streamlit-mcp](https://github.com/dkedar7/streamlit-mcp)** lets an AI agent use your Streamlit app without a browser.
+- **[Standpipe](https://github.com/dkedar7/standpipe)** shows an AI agent how to look up the current water rule, record or method, and when to call a person. It's a draft that no licensed operator has reviewed yet. [See the demo](https://standpipe.web.app).
 
 ### Applied work
 
