@@ -15,6 +15,7 @@ I studied chemical engineering at the Institute of Chemical Technology in Mumbai
 
 - **[LangStage](https://github.com/dkedar7/langstage)** gives the LangGraph agent you already wrote a place to work: [web](https://github.com/dkedar7/langstage), [terminal](https://github.com/dkedar7/langstage-cli), [JupyterLab](https://github.com/dkedar7/langstage-jupyter), [VS Code](https://github.com/dkedar7/langstage-vscode) and [documents](https://github.com/dkedar7/langstage-codraft).
 - **[streamlit-mcp](https://github.com/dkedar7/streamlit-mcp)** lets an AI agent use your Streamlit app without a browser.
+- **[tool-from-anything](https://github.com/dkedar7/tool-from-anything)** turns a calculator you trust, in Python, Excel or a web page, into a tool an AI agent can call, and checks that its answers match the original.
 - **[Standpipe](https://github.com/dkedar7/standpipe)** shows an AI agent how to look up the current water rule, record or method, and when to call a person. It's a draft that no licensed operator has reviewed yet. [See the demo](https://standpipe.web.app).
 
 ### Applied work
