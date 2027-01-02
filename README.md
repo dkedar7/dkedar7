@@ -30,4 +30,6 @@ I taught [Show Your Work](https://github.com/dkedar7/show_your_work), a SciPy 20
 
 ### Say hello
 
-If you use one of these tools, or want to build something together, I'd like to hear from you. Find me on [LinkedIn](https://www.linkedin.com/in/dkedar7) or at [dkedar.com](https://dkedar.com).
+Want to build something together? Pick a project on **[Open Ideas](https://open-ideas.web.app)**, my public board of projects that need more people. Your AI agent can find one you can help with, or you can take a small task yourself and post your own idea.
+
+If you use one of these tools, I'd like to hear from you. Find me on [LinkedIn](https://www.linkedin.com/in/dkedar7) or at [dkedar.com](https://dkedar.com).
